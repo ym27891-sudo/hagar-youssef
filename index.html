@@ -55,30 +55,34 @@ body{
 .corner.bl{bottom:9px;left:9px;transform:scaleY(-1)}
 .corner.br{bottom:9px;right:9px;transform:scale(-1,-1)}
 .orn{position:absolute;pointer-events:none}
-.w1{top:-12px;left:9%;width:60px;transform:rotate(-7deg)}
-.w2{top:-16px;left:26%;width:44px;transform:rotate(6deg);opacity:.9}
-.w3{top:-12px;right:9%;width:60px;transform:rotate(7deg)}
-.w4{top:-16px;right:26%;width:44px;transform:rotate(-6deg);opacity:.9}
-.r1{top:33%;left:11px;width:40px}
-.r2{top:44%;left:20px;width:28px;opacity:.92}
-.r3{top:33%;right:11px;width:40px}
-.r4{top:44%;right:20px;width:28px;opacity:.92}
-.b1{bottom:34px;left:26px;width:19px;opacity:.9}
-.b2{bottom:34px;right:26px;width:19px;opacity:.9}
+.w1{top:-14px;left:5%;width:74px;transform:rotate(-7deg)}
+.w2{top:-18px;left:21%;width:56px;transform:rotate(5deg)}
+.w3{top:-10px;left:35%;width:44px;transform:rotate(-3deg);opacity:.92}
+.w4{top:-10px;right:35%;width:44px;transform:rotate(3deg);opacity:.92}
+.w5{top:-18px;right:21%;width:56px;transform:rotate(-5deg)}
+.w6{top:-14px;right:5%;width:74px;transform:rotate(7deg)}
+.r1{top:31%;left:6px;width:56px}
+.r2{top:45%;left:14px;width:38px;opacity:.95}
+.r3{top:31%;right:6px;width:56px}
+.r4{top:45%;right:14px;width:38px;opacity:.95}
+.b1{bottom:30px;left:22px;width:22px;opacity:.92}
+.b2{bottom:30px;right:22px;width:22px;opacity:.92}
 .hero-inner{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:18px}
 .medallion{
-  width:104px;height:104px;border-radius:50%;display:grid;place-items:center;position:relative;
-  background:radial-gradient(circle at 34% 28%,#FCF7EA,#EFE3C8 58%,#DFCFAC);
-  box-shadow:0 0 0 1px rgba(194,160,82,.6),0 0 0 6px rgba(255,255,255,.13),
-             0 8px 20px rgba(30,36,22,.25),inset 0 0 14px rgba(170,140,80,.28);
+  width:128px;height:100px;border-radius:50%/50%;display:grid;place-items:center;position:relative;
+  background:radial-gradient(circle at 36% 28%,#FFFBF0,#F3E6C8 55%,#E2CFA4);
+  box-shadow:0 0 0 2px #C6A24C,0 0 0 3px rgba(240,215,155,.75),0 0 0 8px rgba(255,255,255,.10),
+             0 10px 22px rgba(30,36,22,.28),inset 0 0 16px rgba(170,140,80,.3);
 }
-.medallion svg{width:60px;height:60px}
+.medallion:after{content:'';position:absolute;inset:6px;border-radius:50%;border:1px solid rgba(194,160,82,.45)}
+.medallion svg{width:58px;height:58px;position:relative;z-index:1}
 .eyebrow{font-size:14px;letter-spacing:3px;color:#E8DDBF;opacity:.9;margin:0}
 .names{
   font-family:'Aref Ruqaa',serif;font-weight:400;margin:0;line-height:1.25;
   font-size:clamp(44px,14.5vw,62px);letter-spacing:0;
 }
-.names .amp{font-size:.55em;opacity:.95;padding:0 .06em}
+.names span{display:block}
+.names span + span{margin-top:-.04em}
 .rule{width:132px;height:1px;position:relative;background:linear-gradient(90deg,transparent,rgba(226,203,152,.85),transparent)}
 .rule:after{content:'';position:absolute;left:50%;top:50%;width:5px;height:5px;background:#E0C27E;transform:translate(-50%,-50%) rotate(45deg)}
 .hero-date{margin:0;color:#F0E8D2;font-size:15.5px;letter-spacing:.4px;opacity:.94}
@@ -93,7 +97,7 @@ body{
 .sec{padding:26px 2px 30px;text-align:center;position:relative}
 .sec + .sec:before{content:'';position:absolute;top:0;left:14%;right:14%;height:1px;
   background:linear-gradient(90deg,transparent,rgba(194,160,82,.38),transparent)}
-.sec-title{font-family:'Aref Ruqaa',serif;font-weight:400;font-size:23px;color:var(--olive);margin:0 0 6px}
+.sec-title{font-family:'Amiri',serif;font-weight:700;font-size:23px;color:var(--olive);margin:0 0 6px}
 .sec-sub{margin:0 0 18px;color:var(--ink-3);font-size:13.5px;letter-spacing:.5px}
 .lead{font-size:19px;margin:0 0 10px;color:var(--olive)}
 .body-text{margin:0 auto;max-width:330px;color:var(--ink-2);font-size:16.5px}
@@ -109,7 +113,7 @@ body{
 
 /* place */
 .place{border:1px solid rgba(194,160,82,.38);border-radius:16px;background:rgba(255,255,255,.45);padding:20px 16px 22px}
-.place .d{font-family:'Aref Ruqaa',serif;font-size:22px;color:var(--olive);margin:0 0 2px}
+.place .d{font-family:'Amiri',serif;font-weight:700;font-size:22px;color:var(--olive);margin:0 0 2px}
 .place .t{margin:0 0 10px;color:var(--ink-2);font-size:16px}
 .place .v{margin:0 0 18px;font-size:17px;color:var(--ink)}
 .place .v small{display:block;font-size:13px;color:var(--ink-3);margin-top:2px}
@@ -179,7 +183,7 @@ body{
 </style>
 </head>
 <body>
-<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><symbol id="wisteria1" viewBox="0 0 100 170"><g transform="scale(1.0)"><path d="M50,0 C50,14 49,26 50,40" stroke="#6B5175" stroke-width="1.6" fill="none" opacity="0.65"/><circle cx="26.0" cy="14.8" r="4.77" fill="#7A5F84" opacity="0.84"/><circle cx="36.3" cy="13.9" r="4.45" fill="#A489AC" opacity="0.84"/><circle cx="44.6" cy="14.8" r="4.50" fill="#8C6F94" opacity="0.95"/><circle cx="54.4" cy="14.7" r="4.63" fill="#8C6F94" opacity="0.98"/><circle cx="63.4" cy="12.9" r="4.59" fill="#B79CBC" opacity="0.94"/><circle cx="74.2" cy="14.5" r="4.58" fill="#B79CBC" opacity="0.99"/><circle cx="22.5" cy="31.6" r="4.60" fill="#B79CBC" opacity="0.99"/><circle cx="32.2" cy="31.8" r="4.79" fill="#8C6F94" opacity="0.85"/><circle cx="41.5" cy="32.9" r="4.15" fill="#7A5F84" opacity="0.98"/><circle cx="50.7" cy="32.0" r="4.83" fill="#94789B" opacity="0.97"/><circle cx="59.4" cy="31.5" r="4.53" fill="#B79CBC" opacity="0.97"/><circle cx="68.4" cy="32.2" r="4.08" fill="#A489AC" opacity="0.95"/><circle cx="77.5" cy="32.4" r="4.35" fill="#7A5F84" opacity="0.84"/><circle cx="23.9" cy="49.1" r="4.00" fill="#B79CBC" opacity="0.89"/><circle cx="32.8" cy="49.9" r="4.11" fill="#94789B" opacity="0.93"/><circle cx="41.1" cy="49.2" r="4.26" fill="#8C6F94" opacity="0.96"/><circle cx="50.1" cy="50.9" r="4.05" fill="#94789B" opacity="0.88"/><circle cx="59.3" cy="49.6" r="4.57" fill="#94789B" opacity="0.93"/><circle cx="67.9" cy="49.7" r="4.53" fill="#94789B" opacity="0.97"/><circle cx="76.4" cy="50.1" r="4.20" fill="#8C6F94" opacity="0.91"/><circle cx="28.9" cy="67.1" r="4.38" fill="#B79CBC" opacity="0.91"/><circle cx="37.2" cy="66.6" r="4.09" fill="#94789B" opacity="0.96"/><circle cx="45.6" cy="67.2" r="4.28" fill="#A489AC" opacity="0.92"/><circle cx="53.7" cy="66.0" r="4.10" fill="#7A5F84" opacity="0.83"/><circle cx="63.2" cy="66.0" r="4.33" fill="#B79CBC" opacity="0.82"/><circle cx="71.3" cy="66.4" r="3.77" fill="#94789B" opacity="0.85"/><circle cx="30.3" cy="82.2" r="3.59" fill="#A489AC" opacity="0.94"/><circle cx="38.6" cy="82.5" r="3.90" fill="#B79CBC" opacity="0.91"/><circle cx="45.5" cy="82.7" r="3.71" fill="#A489AC" opacity="0.87"/><circle cx="53.5" cy="83.6" r="4.09" fill="#94789B" opacity="0.90"/><circle cx="62.3" cy="82.3" r="3.69" fill="#8C6F94" opacity="0.95"/><circle cx="68.9" cy="83.5" r="3.88" fill="#94789B" opacity="0.97"/><circle cx="36.4" cy="98.3" r="3.59" fill="#B79CBC" opacity="0.86"/><circle cx="43.1" cy="97.7" r="3.51" fill="#7A5F84" opacity="0.94"/><circle cx="49.9" cy="98.6" r="3.23" fill="#A489AC" opacity="0.98"/><circle cx="56.9" cy="98.9" r="3.35" fill="#7A5F84" opacity="0.95"/><circle cx="64.2" cy="97.4" r="3.16" fill="#8C6F94" opacity="0.93"/><circle cx="36.5" cy="113.0" r="3.15" fill="#94789B" opacity="0.91"/><circle cx="43.3" cy="111.6" r="3.00" fill="#B79CBC" opacity="0.93"/><circle cx="50.0" cy="113.1" r="3.10" fill="#94789B" opacity="0.91"/><circle cx="56.3" cy="112.9" r="3.40" fill="#8C6F94" opacity="0.85"/><circle cx="63.6" cy="112.7" r="3.20" fill="#A489AC" opacity="0.88"/><circle cx="40.7" cy="125.4" r="3.05" fill="#94789B" opacity="0.88"/><circle cx="47.6" cy="125.4" r="2.86" fill="#94789B" opacity="0.86"/><circle cx="53.3" cy="124.0" r="2.70" fill="#94789B" opacity="0.86"/><circle cx="59.3" cy="125.2" r="3.05" fill="#7A5F84" opacity="0.88"/><circle cx="44.1" cy="136.4" r="2.78" fill="#B79CBC" opacity="0.84"/><circle cx="50.1" cy="136.1" r="2.36" fill="#8C6F94" opacity="0.89"/><circle cx="56.0" cy="136.2" r="2.40" fill="#8C6F94" opacity="0.93"/><circle cx="48.0" cy="147.7" r="2.31" fill="#A489AC" opacity="0.92"/><circle cx="53.0" cy="147.7" r="2.19" fill="#94789B" opacity="0.99"/><circle cx="49.9" cy="157.5" r="2.08" fill="#7A5F84" opacity="0.82"/><path d="M49,10 C42,4 32,4 27,9 C33,14 43,14 49,10 Z" fill="#7C8A67" opacity="0.85"/><path d="M51,16 C58,10 68,10 73,15 C67,20 57,20 51,16 Z" fill="#8B9778" opacity="0.8"/></g></symbol><symbol id="rose2" viewBox="0 0 60 54"><g transform="scale(1.0)"><circle cx="39.2" cy="32.5" r="8.6" fill="#CB8DA3" opacity="0.95"/><circle cx="32.5" cy="39.2" r="8.6" fill="#CB8DA3" opacity="0.95"/><circle cx="23.3" cy="36.7" r="8.6" fill="#CB8DA3" opacity="0.95"/><circle cx="20.8" cy="27.5" r="8.6" fill="#CB8DA3" opacity="0.95"/><circle cx="27.5" cy="20.8" r="8.6" fill="#CB8DA3" opacity="0.95"/><circle cx="36.7" cy="23.3" r="8.6" fill="#CB8DA3" opacity="0.95"/><circle cx="33.5" cy="33.0" r="6.2" fill="#BE7C95"/><circle cx="27.0" cy="33.5" r="6.2" fill="#BE7C95"/><circle cx="26.5" cy="27.0" r="6.2" fill="#BE7C95"/><circle cx="33.0" cy="26.5" r="6.2" fill="#BE7C95"/><circle cx="30" cy="30" r="3.4" fill="#A9627E"/><path d="M27, 31 a3,3 0 1,0 6,0 a2.2,2.2 0 1,0 -4.4,0" stroke="#8E4E66" stroke-width="1.1" fill="none" opacity="0.9"/><path d="M20,36 C12,34 6,38 4,45 C12,47 18,44 20,36 Z" fill="#7C8A67"/><path d="M40,36 C48,34 54,38 56,45 C48,47 42,44 40,36 Z" fill="#8B9778"/></g></symbol><symbol id="bud3" viewBox="0 0 24 34"><path d="M12,33 C12,26 12,20 12,14" stroke="#7C8A67" stroke-width="1.4" fill="none"/><ellipse cx="12" cy="9" rx="5.4" ry="7" fill="#B98AA6"/><ellipse cx="12" cy="7.5" rx="3.1" ry="4.4" fill="#CB9DB6" opacity="0.85"/><path d="M12,16 C8,14 5,15 4,18 C8,19 11,18 12,16 Z" fill="#7C8A67"/><path d="M12,20 C16,18 19,19 20,22 C16,23 13,22 12,20 Z" fill="#8B9778"/></symbol><symbol id="corner4" viewBox="0 0 100 100"><path d="M4,96 C4,58 16,26 52,10" stroke="currentColor" stroke-width="1.1" fill="none" opacity="0.9"/><path d="M4,80 C14,60 26,44 48,32" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.55"/><path d="M18,62 C10,58 6,50 6,42 C14,46 18,53 18,62 Z" fill="currentColor" opacity="0.5"/><path d="M34,38 C30,30 30,22 34,15 C40,22 40,31 34,38 Z" fill="currentColor" opacity="0.5"/><circle cx="52" cy="10" r="2.1" fill="currentColor" opacity="0.8"/></symbol></svg>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><symbol id="wisteria1" viewBox="0 0 100 165"><g transform="scale(1.0)"><path d="M50,0 C50,10 49,20 50,30" stroke="#6B5175" stroke-width="1.8" fill="none" opacity="0.7"/><circle cx="28.6" cy="10.7" r="5.34" fill="#C4ACC8"/><circle cx="27.1" cy="9.1" r="2.24" fill="#FFFFFF" opacity="0.22"/><circle cx="35.7" cy="10.0" r="5.11" fill="#C4ACC8"/><circle cx="34.3" cy="8.5" r="2.15" fill="#FFFFFF" opacity="0.22"/><circle cx="43.2" cy="10.6" r="4.85" fill="#C4ACC8"/><circle cx="41.8" cy="9.1" r="2.04" fill="#FFFFFF" opacity="0.22"/><circle cx="49.4" cy="10.7" r="5.10" fill="#C4ACC8"/><circle cx="48.0" cy="9.1" r="2.14" fill="#FFFFFF" opacity="0.22"/><circle cx="57.3" cy="9.0" r="5.11" fill="#C4ACC8"/><circle cx="55.9" cy="7.5" r="2.15" fill="#FFFFFF" opacity="0.22"/><circle cx="64.3" cy="9.5" r="5.47" fill="#C4ACC8"/><circle cx="62.7" cy="7.8" r="2.30" fill="#FFFFFF" opacity="0.22"/><circle cx="71.5" cy="9.1" r="4.80" fill="#C4ACC8"/><circle cx="70.1" cy="7.6" r="2.02" fill="#FFFFFF" opacity="0.22"/><circle cx="26.0" cy="24.9" r="4.96" fill="#BCA4C1"/><circle cx="24.6" cy="23.4" r="2.08" fill="#FFFFFF" opacity="0.22"/><circle cx="32.5" cy="23.8" r="4.71" fill="#BCA4C1"/><circle cx="31.2" cy="22.4" r="1.98" fill="#FFFFFF" opacity="0.22"/><circle cx="39.4" cy="23.9" r="5.05" fill="#BCA4C1"/><circle cx="38.0" cy="22.4" r="2.12" fill="#FFFFFF" opacity="0.22"/><circle cx="46.2" cy="23.5" r="4.85" fill="#BCA4C1"/><circle cx="44.9" cy="22.0" r="2.04" fill="#FFFFFF" opacity="0.22"/><circle cx="53.4" cy="23.6" r="4.71" fill="#BCA4C1"/><circle cx="52.1" cy="22.2" r="1.98" fill="#FFFFFF" opacity="0.22"/><circle cx="60.7" cy="24.1" r="5.15" fill="#BCA4C1"/><circle cx="59.3" cy="22.6" r="2.16" fill="#FFFFFF" opacity="0.22"/><circle cx="66.8" cy="25.0" r="5.31" fill="#BCA4C1"/><circle cx="65.3" cy="23.4" r="2.23" fill="#FFFFFF" opacity="0.22"/><circle cx="73.6" cy="23.7" r="5.21" fill="#BCA4C1"/><circle cx="72.1" cy="22.1" r="2.19" fill="#FFFFFF" opacity="0.22"/><circle cx="26.7" cy="38.9" r="4.90" fill="#B59DBB"/><circle cx="25.3" cy="37.4" r="2.06" fill="#FFFFFF" opacity="0.22"/><circle cx="33.6" cy="38.3" r="4.81" fill="#B59DBB"/><circle cx="32.2" cy="36.9" r="2.02" fill="#FFFFFF" opacity="0.22"/><circle cx="40.0" cy="38.8" r="5.19" fill="#B59DBB"/><circle cx="38.6" cy="37.2" r="2.18" fill="#FFFFFF" opacity="0.22"/><circle cx="46.6" cy="38.2" r="4.62" fill="#B59DBB"/><circle cx="45.3" cy="36.8" r="1.94" fill="#FFFFFF" opacity="0.22"/><circle cx="53.1" cy="38.6" r="4.89" fill="#B59DBB"/><circle cx="51.7" cy="37.1" r="2.05" fill="#FFFFFF" opacity="0.22"/><circle cx="59.7" cy="38.1" r="5.09" fill="#B59DBB"/><circle cx="58.3" cy="36.6" r="2.14" fill="#FFFFFF" opacity="0.22"/><circle cx="67.0" cy="37.7" r="4.91" fill="#B59DBB"/><circle cx="65.7" cy="36.3" r="2.06" fill="#FFFFFF" opacity="0.22"/><circle cx="73.6" cy="38.6" r="4.96" fill="#B59DBB"/><circle cx="72.2" cy="37.1" r="2.09" fill="#FFFFFF" opacity="0.22"/><circle cx="27.3" cy="52.0" r="4.44" fill="#AE96B4"/><circle cx="26.0" cy="50.6" r="1.86" fill="#FFFFFF" opacity="0.22"/><circle cx="33.3" cy="52.4" r="5.08" fill="#AE96B4"/><circle cx="31.9" cy="50.9" r="2.13" fill="#FFFFFF" opacity="0.22"/><circle cx="40.4" cy="51.8" r="4.53" fill="#AE96B4"/><circle cx="39.2" cy="50.4" r="1.90" fill="#FFFFFF" opacity="0.22"/><circle cx="46.8" cy="53.0" r="4.93" fill="#AE96B4"/><circle cx="45.4" cy="51.5" r="2.07" fill="#FFFFFF" opacity="0.22"/><circle cx="53.3" cy="52.7" r="4.57" fill="#AE96B4"/><circle cx="52.0" cy="51.3" r="1.92" fill="#FFFFFF" opacity="0.22"/><circle cx="59.7" cy="52.9" r="4.80" fill="#AE96B4"/><circle cx="58.4" cy="51.5" r="2.02" fill="#FFFFFF" opacity="0.22"/><circle cx="66.1" cy="51.5" r="4.78" fill="#AE96B4"/><circle cx="64.8" cy="50.1" r="2.01" fill="#FFFFFF" opacity="0.22"/><circle cx="73.2" cy="51.0" r="4.94" fill="#AE96B4"/><circle cx="71.8" cy="49.5" r="2.08" fill="#FFFFFF" opacity="0.22"/><circle cx="31.8" cy="66.8" r="4.71" fill="#A78FAE"/><circle cx="30.5" cy="65.4" r="1.98" fill="#FFFFFF" opacity="0.22"/><circle cx="38.0" cy="66.0" r="4.59" fill="#A78FAE"/><circle cx="36.7" cy="64.7" r="1.93" fill="#FFFFFF" opacity="0.22"/><circle cx="43.7" cy="65.1" r="4.79" fill="#A78FAE"/><circle cx="42.4" cy="63.7" r="2.01" fill="#FFFFFF" opacity="0.22"/><circle cx="50.1" cy="65.4" r="4.56" fill="#A78FAE"/><circle cx="48.8" cy="64.0" r="1.91" fill="#FFFFFF" opacity="0.22"/><circle cx="56.2" cy="65.7" r="4.45" fill="#A78FAE"/><circle cx="54.9" cy="64.4" r="1.87" fill="#FFFFFF" opacity="0.22"/><circle cx="62.4" cy="66.2" r="4.63" fill="#A78FAE"/><circle cx="61.1" cy="64.9" r="1.94" fill="#FFFFFF" opacity="0.22"/><circle cx="68.5" cy="65.1" r="4.38" fill="#A78FAE"/><circle cx="67.3" cy="63.7" r="1.84" fill="#FFFFFF" opacity="0.22"/><circle cx="32.2" cy="79.2" r="4.47" fill="#A087A7"/><circle cx="31.0" cy="77.8" r="1.88" fill="#FFFFFF" opacity="0.22"/><circle cx="38.8" cy="79.6" r="4.45" fill="#A087A7"/><circle cx="37.5" cy="78.3" r="1.87" fill="#FFFFFF" opacity="0.22"/><circle cx="43.9" cy="79.7" r="4.36" fill="#A087A7"/><circle cx="42.7" cy="78.4" r="1.83" fill="#FFFFFF" opacity="0.22"/><circle cx="49.5" cy="78.0" r="3.96" fill="#A087A7"/><circle cx="48.4" cy="76.8" r="1.67" fill="#FFFFFF" opacity="0.22"/><circle cx="56.1" cy="78.5" r="4.02" fill="#A087A7"/><circle cx="55.0" cy="77.3" r="1.69" fill="#FFFFFF" opacity="0.22"/><circle cx="61.7" cy="78.7" r="4.00" fill="#A087A7"/><circle cx="60.6" cy="77.5" r="1.68" fill="#FFFFFF" opacity="0.22"/><circle cx="67.0" cy="79.1" r="4.06" fill="#A087A7"/><circle cx="65.8" cy="77.8" r="1.70" fill="#FFFFFF" opacity="0.22"/><circle cx="36.3" cy="92.4" r="3.93" fill="#9980A1"/><circle cx="35.2" cy="91.2" r="1.65" fill="#FFFFFF" opacity="0.22"/><circle cx="41.7" cy="91.9" r="3.69" fill="#9980A1"/><circle cx="40.7" cy="90.8" r="1.55" fill="#FFFFFF" opacity="0.22"/><circle cx="47.2" cy="91.8" r="3.79" fill="#9980A1"/><circle cx="46.1" cy="90.7" r="1.59" fill="#FFFFFF" opacity="0.22"/><circle cx="52.2" cy="92.8" r="3.97" fill="#9980A1"/><circle cx="51.1" cy="91.6" r="1.67" fill="#FFFFFF" opacity="0.22"/><circle cx="57.7" cy="92.2" r="4.14" fill="#9980A1"/><circle cx="56.6" cy="91.0" r="1.74" fill="#FFFFFF" opacity="0.22"/><circle cx="62.9" cy="91.0" r="3.76" fill="#9980A1"/><circle cx="61.8" cy="89.9" r="1.58" fill="#FFFFFF" opacity="0.22"/><circle cx="37.8" cy="103.3" r="3.77" fill="#92799A"/><circle cx="36.8" cy="102.2" r="1.58" fill="#FFFFFF" opacity="0.22"/><circle cx="42.7" cy="104.1" r="3.52" fill="#92799A"/><circle cx="41.8" cy="103.0" r="1.48" fill="#FFFFFF" opacity="0.22"/><circle cx="48.1" cy="104.6" r="3.67" fill="#92799A"/><circle cx="47.1" cy="103.5" r="1.54" fill="#FFFFFF" opacity="0.22"/><circle cx="52.2" cy="104.3" r="3.61" fill="#92799A"/><circle cx="51.1" cy="103.2" r="1.52" fill="#FFFFFF" opacity="0.22"/><circle cx="57.6" cy="103.6" r="3.73" fill="#92799A"/><circle cx="56.5" cy="102.5" r="1.57" fill="#FFFFFF" opacity="0.22"/><circle cx="61.9" cy="103.6" r="3.91" fill="#92799A"/><circle cx="60.8" cy="102.4" r="1.64" fill="#FFFFFF" opacity="0.22"/><circle cx="41.3" cy="114.6" r="3.54" fill="#8B7294"/><circle cx="40.3" cy="113.6" r="1.49" fill="#FFFFFF" opacity="0.22"/><circle cx="45.2" cy="115.9" r="3.48" fill="#8B7294"/><circle cx="44.2" cy="114.8" r="1.46" fill="#FFFFFF" opacity="0.22"/><circle cx="49.9" cy="114.5" r="3.13" fill="#8B7294"/><circle cx="49.0" cy="113.6" r="1.32" fill="#FFFFFF" opacity="0.22"/><circle cx="55.0" cy="114.1" r="3.52" fill="#8B7294"/><circle cx="54.0" cy="113.0" r="1.48" fill="#FFFFFF" opacity="0.22"/><circle cx="59.7" cy="115.1" r="3.21" fill="#8B7294"/><circle cx="58.8" cy="114.2" r="1.35" fill="#FFFFFF" opacity="0.22"/><circle cx="44.2" cy="125.9" r="3.16" fill="#846A8D"/><circle cx="43.3" cy="125.0" r="1.33" fill="#FFFFFF" opacity="0.22"/><circle cx="47.9" cy="124.8" r="3.00" fill="#846A8D"/><circle cx="47.1" cy="123.9" r="1.26" fill="#FFFFFF" opacity="0.22"/><circle cx="51.7" cy="125.3" r="3.04" fill="#846A8D"/><circle cx="50.9" cy="124.4" r="1.28" fill="#FFFFFF" opacity="0.22"/><circle cx="55.9" cy="124.2" r="3.14" fill="#846A8D"/><circle cx="55.0" cy="123.3" r="1.32" fill="#FFFFFF" opacity="0.22"/><circle cx="44.1" cy="134.0" r="2.70" fill="#7D6387"/><circle cx="43.3" cy="133.2" r="1.14" fill="#FFFFFF" opacity="0.22"/><circle cx="48.6" cy="134.8" r="2.58" fill="#7D6387"/><circle cx="47.8" cy="134.0" r="1.08" fill="#FFFFFF" opacity="0.22"/><circle cx="51.5" cy="133.7" r="2.96" fill="#7D6387"/><circle cx="50.7" cy="132.8" r="1.24" fill="#FFFFFF" opacity="0.22"/><circle cx="56.0" cy="133.7" r="2.66" fill="#7D6387"/><circle cx="55.2" cy="132.9" r="1.12" fill="#FFFFFF" opacity="0.22"/><circle cx="46.8" cy="142.7" r="2.63" fill="#765C80"/><circle cx="46.1" cy="141.9" r="1.10" fill="#FFFFFF" opacity="0.22"/><circle cx="49.8" cy="142.8" r="2.54" fill="#765C80"/><circle cx="49.1" cy="142.0" r="1.07" fill="#FFFFFF" opacity="0.22"/><circle cx="53.3" cy="143.0" r="2.38" fill="#765C80"/><circle cx="52.7" cy="142.3" r="1.00" fill="#FFFFFF" opacity="0.22"/><circle cx="48.8" cy="148.2" r="2.08" fill="#6F557A"/><circle cx="48.2" cy="147.5" r="0.87" fill="#FFFFFF" opacity="0.22"/><circle cx="52.0" cy="148.4" r="2.26" fill="#6F557A"/><circle cx="51.3" cy="147.7" r="0.95" fill="#FFFFFF" opacity="0.22"/><circle cx="50.1" cy="155.7" r="1.94" fill="#684E74"/><circle cx="49.6" cy="155.1" r="0.82" fill="#FFFFFF" opacity="0.22"/><path d="M47,8 C38,2 27,2 21,8 C29,14 41,14 47,8 Z" fill="#7C8A67" opacity="0.9"/><path d="M53,14 C62,8 73,8 79,14 C71,20 59,20 53,14 Z" fill="#8B9778" opacity="0.85"/></g></symbol><symbol id="rose2" viewBox="0 0 60 54"><g transform="scale(1.0)"><defs><radialGradient id="rg2" cx="38%" cy="30%" r="72%"><stop offset="0%" stop-color="#E0A9BC"/><stop offset="55%" stop-color="#C5829B"/><stop offset="100%" stop-color="#9E5B76"/></radialGradient></defs><ellipse cx="40.0" cy="32.1" rx="9.4" ry="8.0" transform="rotate(0 40.0 32.1)" fill="url(#rg2)" stroke="#A9617B" stroke-width="0.4" opacity="0.98"/><ellipse cx="33.2" cy="39.7" rx="9.4" ry="8.0" transform="rotate(60 33.2 39.7)" fill="url(#rg2)" stroke="#A9617B" stroke-width="0.4" opacity="0.98"/><ellipse cx="23.2" cy="37.6" rx="9.4" ry="8.0" transform="rotate(120 23.2 37.6)" fill="url(#rg2)" stroke="#A9617B" stroke-width="0.4" opacity="0.98"/><ellipse cx="20.0" cy="27.9" rx="9.4" ry="8.0" transform="rotate(180 20.0 27.9)" fill="url(#rg2)" stroke="#A9617B" stroke-width="0.4" opacity="0.98"/><ellipse cx="26.8" cy="20.3" rx="9.4" ry="8.0" transform="rotate(240 26.8 20.3)" fill="url(#rg2)" stroke="#A9617B" stroke-width="0.4" opacity="0.98"/><ellipse cx="36.8" cy="22.4" rx="9.4" ry="8.0" transform="rotate(300 36.8 22.4)" fill="url(#rg2)" stroke="#A9617B" stroke-width="0.4" opacity="0.98"/><ellipse cx="34.3" cy="33.6" rx="6.4" ry="5.4" transform="rotate(0 34.3 33.6)" fill="#CE8FA6" opacity="0.95"/><ellipse cx="27.9" cy="35.2" rx="6.4" ry="5.4" transform="rotate(72 27.9 35.2)" fill="#CE8FA6" opacity="0.95"/><ellipse cx="24.4" cy="29.6" rx="6.4" ry="5.4" transform="rotate(144 24.4 29.6)" fill="#CE8FA6" opacity="0.95"/><ellipse cx="28.6" cy="24.6" rx="6.4" ry="5.4" transform="rotate(216 28.6 24.6)" fill="#CE8FA6" opacity="0.95"/><ellipse cx="34.7" cy="27.0" rx="6.4" ry="5.4" transform="rotate(288 34.7 27.0)" fill="#CE8FA6" opacity="0.95"/><path d="M27,32 a4.2,4.2 0 1,0 7.2,-2.4 a3.0,3.0 0 1,0 -5.2,1.4 a1.9,1.9 0 1,0 3.2,0.6" stroke="#8E4E66" stroke-width="1.3" fill="none" opacity="0.95"/><path d="M22,21 a11,11 0 0,1 9,-6" stroke="#FFFFFF" stroke-width="1.4" fill="none" opacity="0.4"/><path d="M17,37 C8,35 2,39 0,47 C9,49 15,45 17,37 Z" fill="#7C8A67"/><path d="M43,37 C52,35 58,39 60,47 C51,49 45,45 43,37 Z" fill="#8B9778"/></g></symbol><symbol id="bud3" viewBox="0 0 24 34"><path d="M12,33 C12,26 12,20 12,14" stroke="#7C8A67" stroke-width="1.4" fill="none"/><ellipse cx="12" cy="9" rx="5.4" ry="7" fill="#B98AA6"/><ellipse cx="12" cy="7.5" rx="3.1" ry="4.4" fill="#CB9DB6" opacity="0.85"/><path d="M12,16 C8,14 5,15 4,18 C8,19 11,18 12,16 Z" fill="#7C8A67"/><path d="M12,20 C16,18 19,19 20,22 C16,23 13,22 12,20 Z" fill="#8B9778"/></symbol><symbol id="corner4" viewBox="0 0 100 100"><path d="M4,96 C4,58 16,26 52,10" stroke="currentColor" stroke-width="1.1" fill="none" opacity="0.9"/><path d="M4,80 C14,60 26,44 48,32" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.55"/><path d="M18,62 C10,58 6,50 6,42 C14,46 18,53 18,62 Z" fill="currentColor" opacity="0.5"/><path d="M34,38 C30,30 30,22 34,15 C40,22 40,31 34,38 Z" fill="currentColor" opacity="0.5"/><circle cx="52" cy="10" r="2.1" fill="currentColor" opacity="0.8"/></symbol></svg>
 <div class="wrap">
 
   <header class="hero">
@@ -192,6 +196,8 @@ body{
     <svg class="orn w2"><use href="#wisteria1"/></svg>
     <svg class="orn w3"><use href="#wisteria1"/></svg>
     <svg class="orn w4"><use href="#wisteria1"/></svg>
+    <svg class="orn w5"><use href="#wisteria1"/></svg>
+    <svg class="orn w6"><use href="#wisteria1"/></svg>
     <svg class="orn r1"><use href="#rose2"/></svg>
     <svg class="orn r2"><use href="#bud3"/></svg>
     <svg class="orn r3"><use href="#rose2"/></svg>
@@ -202,7 +208,7 @@ body{
     <div class="hero-inner">
       <div class="medallion"><svg viewBox="0 0 60 60" aria-hidden="true"><ellipse cx="40.0" cy="30.0" rx="7.4" ry="5.2" transform="rotate(0 40.0 30.0)" fill="#FDFBF4" stroke="#E4D9BE" stroke-width="0.5"/><ellipse cx="37.1" cy="37.1" rx="7.4" ry="5.2" transform="rotate(45 37.1 37.1)" fill="#FDFBF4" stroke="#E4D9BE" stroke-width="0.5"/><ellipse cx="30.0" cy="40.0" rx="7.4" ry="5.2" transform="rotate(90 30.0 40.0)" fill="#FDFBF4" stroke="#E4D9BE" stroke-width="0.5"/><ellipse cx="22.9" cy="37.1" rx="7.4" ry="5.2" transform="rotate(135 22.9 37.1)" fill="#FDFBF4" stroke="#E4D9BE" stroke-width="0.5"/><ellipse cx="20.0" cy="30.0" rx="7.4" ry="5.2" transform="rotate(180 20.0 30.0)" fill="#FDFBF4" stroke="#E4D9BE" stroke-width="0.5"/><ellipse cx="22.9" cy="22.9" rx="7.4" ry="5.2" transform="rotate(225 22.9 22.9)" fill="#FDFBF4" stroke="#E4D9BE" stroke-width="0.5"/><ellipse cx="30.0" cy="20.0" rx="7.4" ry="5.2" transform="rotate(270 30.0 20.0)" fill="#FDFBF4" stroke="#E4D9BE" stroke-width="0.5"/><ellipse cx="37.1" cy="22.9" rx="7.4" ry="5.2" transform="rotate(315 37.1 22.9)" fill="#FDFBF4" stroke="#E4D9BE" stroke-width="0.5"/><circle cx="34.7" cy="31.7" r="4.4" fill="#F7F1E2"/><circle cx="29.8" cy="35.0" r="4.4" fill="#F7F1E2"/><circle cx="25.2" cy="31.4" r="4.4" fill="#F7F1E2"/><circle cx="27.2" cy="25.9" r="4.4" fill="#F7F1E2"/><circle cx="33.1" cy="26.1" r="4.4" fill="#F7F1E2"/><circle cx="30" cy="30" r="3" fill="#DCC583"/></svg></div>
       <p class="eyebrow">دعوة خطوبة</p>
-      <h1 class="names gold-text">هاجر <span class="amp">و</span> يوسف</h1>
+      <h1 class="names gold-text"><span>هاجر</span><span>ويوسف</span></h1>
       <div class="rule"></div>
       <p class="hero-date">الجمعة ٥ فبراير ٢٠٢٧ · ٦ مساءً</p>
     </div>
@@ -246,8 +252,12 @@ body{
 
     <section class="sec rv">
       <h2 class="sec-title">هل ستشرفنا؟</h2>
-      <p class="sec-sub">من فضلك أكّد حضورك قبل ٢٠ يناير</p>
-      <form class="form" id="rsvp" novalidate>
+      <form class="form" id="rsvp" action="https://formsubmit.co/ym27891@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="تأكيد حضور — دعوة هاجر ويوسف">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://ym27891-sudo.github.io/hagar-youssef/?sent=1">
+        <input type="hidden" name="_honey" style="display:none">
         <label class="field">
           <span>الاسم</span>
           <input type="text" name="name" id="rsvp-name" autocomplete="name" required placeholder="اكتب اسمك">
@@ -269,7 +279,7 @@ body{
           </select>
         </label>
         <button class="btn submit" type="submit" id="rsvp-btn">تأكيد الحضور</button>
-        <p class="hint">ردك بيوصلنا على طول.</p>
+        <p class="hint">الرد بيوصلنا فورًا.</p>
         <p class="err" id="rsvp-err" hidden>معلش، الرد مبعتش. جرّب تاني بعد لحظة.</p>
       </form>
       <div class="thanks" id="thanks" hidden>
@@ -286,7 +296,7 @@ body{
       <div class="album">
         <div class="album-in">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="M21 16l-5-5-6 6"/></svg>
-          <p>الصور قريباً</p>
+          <p>الصور قريبًا</p>
         </div>
       </div>
       <p class="cap">هنحط هنا صور من حكايتنا.</p>
@@ -329,11 +339,8 @@ body{
   }
 
   var form = document.getElementById('rsvp');
-  var btn = document.getElementById('rsvp-btn');
-  var err = document.getElementById('rsvp-err');
   var thanks = document.getElementById('thanks');
   var guestsField = document.getElementById('guests-field');
-  var ENDPOINT = 'https://formsubmit.co/ajax/ym27891@gmail.com';
 
   form.querySelectorAll('input[name="attendance"]').forEach(function(r){
     r.addEventListener('change', function(){
@@ -343,35 +350,18 @@ body{
   });
 
   form.addEventListener('submit', function(e){
-    e.preventDefault();
-    err.hidden = true;
     var name = document.getElementById('rsvp-name').value.trim();
-    if (!name) { document.getElementById('rsvp-name').focus(); return; }
+    if (!name) { e.preventDefault(); document.getElementById('rsvp-name').focus(); return; }
     var attending = form.querySelector('input[name="attendance"]:checked').value === 'سأحضر';
-    var payload = {
-      'الاسم': name,
-      'الحضور': attending ? 'سأحضر' : 'لن أتمكن',
-      'عدد الأفراد': attending ? form.querySelector('select[name="guests"]').value : '—',
-      '_subject': 'تأكيد حضور — دعوة هاجر ويوسف',
-      '_template': 'table',
-      '_captcha': 'false'
-    };
-    btn.disabled = true; btn.textContent = 'بنبعت…';
-    fetch(ENDPOINT, {
-      method:'POST',
-      headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body: JSON.stringify(payload)
-    }).then(function(r){ return r.json().then(function(j){ return {ok:r.ok, j:j}; }); })
-      .then(function(res){
-        if(!res.ok || String(res.j.success) === 'false') throw new Error('failed');
-        form.hidden = true; thanks.hidden = false;
-        thanks.scrollIntoView({behavior:'smooth', block:'center'});
-      })
-      .catch(function(){
-        btn.disabled = false; btn.textContent = 'تأكيد الحضور';
-        err.hidden = false;
-      });
+    if (!attending) { form.querySelector('select[name="guests"]').value = '—'; }
+    var b = document.getElementById('rsvp-btn');
+    b.textContent = 'بنبعت…'; b.disabled = true;
   });
+
+  if (location.search.indexOf('sent=1') !== -1) {
+    form.hidden = true; thanks.hidden = false;
+    setTimeout(function(){ thanks.scrollIntoView({behavior:'smooth', block:'center'}); }, 300);
+  }
 })();
 </script>
 </body>
